@@ -1,0 +1,28 @@
+{
+  "testUsers": {
+    "validUser": {
+      "personalNumber": "11111111111",
+      "amount": "1400",
+      "percentage": 12.0,
+      "serviceName": "GEL"
+    },
+    "invalidUser": {
+      "personalNumber": "00000000000",
+      "amount": "0",
+      "percentage": 0.0,
+      "serviceName": "INVALID"
+    }
+  },
+  "searchTerms": {
+    "validSearch": "თიბისი",
+    "invalidSearch": "invalidsearchterm"
+  },
+  "urls": {
+    "baseUrl": "https://tbcpay.ge/",
+    "searchResultUrl": "https://tbcpay.ge/search-result/თიბისი"
+  },
+  "expectedResults": {
+    "searchResult": "თიბისი ბანკი",
+    "messageClass": "text-gray-500 mt-2 text-sm"
+  }
+}
